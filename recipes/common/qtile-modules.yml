@@ -8,7 +8,6 @@ modules:
           - xdg-desktop-portal-gtk
           - xfce4-terminal
           - swayidle
-          - python3-pywlroots
           - python3-mypy
 
     - type: files
