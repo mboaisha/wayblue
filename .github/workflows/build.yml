@@ -76,7 +76,8 @@ jobs:
         with:
           containers: ${{ env.BASE_IMAGE_NAME }}:${{ env.IMAGE_MAJOR_VERSION }}
           registry: 'quay.io/fedora-ostree-desktops'
-          pubkey: 'https://gitlab.com/fedora/ostree/ci-test/-/raw/main/quay.io-fedora-ostree-desktops.pub'
+          # pinned: the key was deleted from main when these images were deprecated on 2026-12-11
+          pubkey: 'https://gitlab.com/fedora/ostree/ci-test/-/raw/048182922d2a99886ba95abfa4a830933bcf0bf9/quay.io-fedora-ostree-desktops.pub'
 
       - name: Build wayblue
         uses: blue-build/github-action@fb86c457fd3d0e13d5e9c1875c6305cf28b09234 # v1.14.0
