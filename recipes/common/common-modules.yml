@@ -102,7 +102,6 @@ modules:
           - gvfs-smb
           - gvfs-nfs
           - gvfs-fuse
-          - gvfs-archive
           - android-tools
 
         # screenshot
